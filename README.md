@@ -119,11 +119,12 @@ Expected Graduation: 2027
 
 ## 🌐 Connect With Me
 
-📧 Email: purvabhrke02@gmail.com
+## 🌐 Connect With Me
 
-
-📍 Sangli, Maharashtra, India
-
+- 💼 LinkedIn: [Purva Bhurke](https://www.linkedin.com/in/purva-bhurke-148971418/)
+- 🐙 GitHub: [@purvabhurke02-hash](https://github.com/purvabhurke02-hash)
+- 📧 Email: purvabhrke02@gmail.com
+- 📍 Sangli, Maharashtra, India
 ---
 
 ### 💡 My Goal
