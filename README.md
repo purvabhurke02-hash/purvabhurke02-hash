@@ -98,12 +98,17 @@
 
 ## 📜 Certifications
 
-- [Python Programming – ITINFO Academy, Sangli](Certificates/Python_Certificate.pdf)
-- [Java Programming – Onestop.AI](Certificates/Java_Certificate.pdf)
-- [C Programming – Wordskill, Sangli](Certificates/C_Certificate.pdf)
-- [Java Full Stack – Engineering Digest](Certificates/Java_Full_Stack_Certificate.pdf)
-- [SQL – Learn More by Satish Dhawale](Certificates/SQL_Certificate.pdf)
+1. [Python & AI Certificate – ITINFO Academy, Sangli](Python_certificate.pdf)
+   - Date: October 2025
 
+2. [SQL Course Certificate – Skill Course](SQL_Certificate.pdf)
+   - Date: December 2026
+
+3. [C Language Certificate – World Skill Computer Education Center, Sangli](c-lang_certificate.pdf)
+   - Date: July 2024
+
+4. [German Language Certificate – 40-Hour Audit Course](german-langauge.pdf)
+   - Institute: PVPIT Budhagaon, in association with Shri Mahalaxmi Academy
 ---
 
 ## 🎓 Education
