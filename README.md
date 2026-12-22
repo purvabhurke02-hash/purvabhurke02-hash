@@ -98,11 +98,11 @@
 
 ## 📜 Certifications
 
-- Python Programming – ITINFO Academy, Sangli.
-- Java Programming – Onestop.AI.
-- C Programming – Wordskill, Sangli.
-- Java Full Stack – Engineering Digest (Self-Study).
-- SQL – Learn More by Satish Dhawale (Self-Study).
+- [Python Programming – ITINFO Academy, Sangli](Certificates/Python_Certificate.pdf)
+- [Java Programming – Onestop.AI](Certificates/Java_Certificate.pdf)
+- [C Programming – Wordskill, Sangli](Certificates/C_Certificate.pdf)
+- [Java Full Stack – Engineering Digest](Certificates/Java_Full_Stack_Certificate.pdf)
+- [SQL – Learn More by Satish Dhawale](Certificates/SQL_Certificate.pdf)
 
 ---
 
@@ -120,6 +120,7 @@ Expected Graduation: 2027
 ## 🌐 Connect With Me
 
 📧 Email: purvabhrke02@gmail.com
+
 
 📍 Sangli, Maharashtra, India
 
