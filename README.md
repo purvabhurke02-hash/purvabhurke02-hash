@@ -98,17 +98,12 @@
 
 ## 📜 Certifications
 
-1. [Python & AI Certificate – ITINFO Academy, Sangli](Python_certificate.pdf)
-   - Date: October 2025
+## My Certifications
 
-2. [SQL Course Certificate – Skill Course](SQL_Certificate.pdf)
-   - Date: December 2026
-
-3. [C Language Certificate – World Skill Computer Education Center, Sangli](c-lang_certificate.pdf)
-   - Date: July 2024
-
-4. [German Language Certificate – 40-Hour Audit Course](german-langauge.pdf)
-   - Institute: PVPIT Budhagaon, in association with Shri Mahalaxmi Academy
+1. [Python & AI Certificate – ITINFO Academy](Certificates/Python_certificate.pdf)
+2. [SQL Certificate – Skill Course](Certificates/SQL_Certificate.pdf)
+3. [C Language Certificate – World Skill](Certificates/c-lang_certificate.pdf)
+4. [German Language Certificate](Certificates/german-langauge.pdf)
 ---
 
 ## 🎓 Education
